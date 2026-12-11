@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fd9aee6d-c639-4ca4-b79d-354707fc3c51" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000944278" />
+      <entry key="S2" value="1.0032237600966853" />
+      <entry key="S5" value="1.1344334943488834" />
+      <entry key="S10" value="1.5740427769539693" />
+      <entry key="S30" value="2.686883787625475" />
+      <entry key="S60" value="3.2427021090321544" />
+      <entry key="M2" value="3.5956940035459364" />
+      <entry key="M5" value="4.141400575522349" />
+      <entry key="M10" value="5.469998978791062" />
+      <entry key="M15" value="6.68302522762943" />
+      <entry key="M30" value="8.887913582713876" />
+      <entry key="H1" value="10.620476972379766" />
+      <entry key="H2" value="11.715227689139464" />
+      <entry key="H4" value="12.411969985283564" />
+      <entry key="D1" value="113.33841454331431" />
+      <entry key="W1" value="354.6434194966755" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="2.875956781324167E-172" />
+      <entry key="M10" value="8.186590712489168E-86" />
+      <entry key="M15" value="6.060204009408749E-57" />
+      <entry key="M30" value="5.565894888717251E-28" />
+      <entry key="H1" value="1.9816928255848034E-13" />
+      <entry key="H2" value="3.97819143098001E-6" />
+      <entry key="H4" value="0.018158011849342858" />
+      <entry key="D1" value="20.558593463945595" />
+      <entry key="W1" value="68.69772592684474" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.982139595355492" />
+      <entry key="S2" value="0.9987084181181155" />
+      <entry key="S5" value="1.1322904472084503" />
+      <entry key="S10" value="1.572377738456789" />
+      <entry key="S30" value="2.6857992146658427" />
+      <entry key="S60" value="3.2420236901971036" />
+      <entry key="M2" value="3.595304000027191" />
+      <entry key="M5" value="4.140717788159123" />
+      <entry key="M10" value="5.468033498877415" />
+      <entry key="M15" value="6.680466113780778" />
+      <entry key="M30" value="8.885354634117377" />
+      <entry key="H1" value="10.618655015540702" />
+      <entry key="H2" value="11.714142975377996" />
+      <entry key="H4" value="12.429525688403539" />
+      <entry key="D1" value="133.89556706048168" />
+      <entry key="W1" value="423.34049230549147" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MtYQfuK0XZwNXiwxgovzuZfvu0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Johan/Desktop/MICROSERVICIOS/PRACTICA_AUTH&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.SvcAuthApplication">
+    <configuration name="SvcAuthApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="svc-auth" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.practica.svc_auth.SvcAuthApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SvcOrdersApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="svc-orders" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.practica.svc_orders.SvcOrdersApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SvcUsersApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="svc-users" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.practica.svc_users.SvcUsersApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fd9aee6d-c639-4ca4-b79d-354707fc3c51" name="Changes" comment="" />
+      <created>1796171316030</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796171316030</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
